@@ -1,0 +1,5 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-9f606dcd1d174a61ad62ff73080b7acb-deployment-144e268f-e1aa-452e-869e-445c2b079e11
+  namespace: apps-dev
